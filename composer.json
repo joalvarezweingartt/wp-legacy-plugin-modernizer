@@ -1,0 +1,1 @@
+{"name":"neuraldev/wp-legacy-plugin-modernizer","description":"WordPress plugin modernization example","type":"project","license":"MIT","authors":[{"name":"Joshua","email":"joalvarezweingartt@gmail.com"}],"require":{"php":">=8.1"},"scripts":{"test":"echo \"See modern/ for tests\""}}
